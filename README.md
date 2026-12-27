@@ -1,5 +1,7 @@
 # SKP Dosen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689747.svg)](https://doi.org/10.5281/zenodo.25689747)
+
 ![SKP Dosen, plugin Claude untuk mengisi SKP di e-Kinerja BKN](assets/thumbnail.png)
 
 Plugin Claude untuk dosen ASN yang mengisi SKP di e-Kinerja BKN. Plugin ini membantu menyusun RHK, mencari bukti, mendraf rencana aksi dan realisasi, memeriksa isian, dan mengisikannya lewat Chrome setelah Anda setujui.
@@ -44,6 +46,12 @@ Tanpa ekstensi Chrome, plugin tetap bisa membuat draf yang Anda tempel sendiri.
 ## Perubahan
 
 **1.0.0**: rilis pertama.
+
+## Cara mengutip
+
+Negara, B. S. (2026). *SKP Dosen* (Versi 1.0.0) [Perangkat lunak]. Zenodo. https://doi.org/10.5281/zenodo.25689747
+
+DOI di atas menunjuk ke versi 1.0.0. Untuk merujuk semua versi, pakai https://doi.org/10.5281/zenodo.25689746.
 
 ## Pembuat dan lisensi
 
