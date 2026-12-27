@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689747.svg)](https://doi.org/10.5281/zenodo.25689747)
 
-![SKP Dosen, plugin Claude untuk mengisi SKP di e-Kinerja BKN](assets/thumbnail.png)
+![SKP Dosen, skill agentic Claude untuk mengisi SKP di e-Kinerja BKN](assets/thumbnail.png)
 
 Plugin Claude untuk dosen ASN yang mengisi SKP di e-Kinerja BKN. Plugin ini membantu menyusun RHK, mencari bukti, mendraf rencana aksi dan realisasi, memeriksa isian, dan mengisikannya lewat Chrome setelah Anda setujui.
 
