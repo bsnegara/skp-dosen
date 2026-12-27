@@ -1,0 +1,18 @@
+{
+  "name": "skp-dosen",
+  "version": "1.0.0",
+  "description": "Menyusun, mengisi, dan memeriksa SKP dosen ASN di e-Kinerja BKN, termasuk mencari bukti di Google Drive dan mengisi formulir lewat Chrome dengan persetujuan pengguna.",
+  "keywords": [
+    "skp",
+    "e-kinerja",
+    "bkn",
+    "dosen",
+    "asn",
+    "angka-kredit"
+  ],
+  "author": {
+    "name": "Benny Sukma Negara"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/bsnegara/skp-dosen"
+}
