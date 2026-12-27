@@ -4,9 +4,9 @@
 
 ![SKP Dosen, skill agentic Claude untuk mengisi SKP di e-Kinerja BKN](assets/thumbnail.png)
 
-Plugin Claude untuk dosen ASN yang mengisi SKP di e-Kinerja BKN. Plugin ini membantu menyusun RHK, mencari bukti, mendraf rencana aksi dan realisasi, memeriksa isian, dan mengisikannya lewat Chrome setelah Anda setujui.
+Skill agentic Claude untuk dosen ASN yang mengisi SKP di e-Kinerja BKN. Skill ini membantu menyusun RHK, mencari bukti, mendraf rencana aksi dan realisasi, memeriksa isian, dan mengisikannya lewat Chrome setelah Anda setujui.
 
-Plugin ini bukan produk resmi BKN atau kementerian.
+Skill ini bukan produk resmi BKN atau kementerian.
 
 ## Isi
 
@@ -17,14 +17,14 @@ Plugin ini bukan produk resmi BKN atau kementerian.
 
 ## Persiapan
 
-1. Pasang plugin dengan salah satu cara:
+1. Pasang skill agentic ini dengan salah satu cara:
    - **Claude di web atau desktop:** unduh [skp-dosen-1.0.0.zip](https://github.com/bsnegara/skp-dosen/raw/main/dist/skp-dosen-1.0.0.zip), buka claude.ai/customize, pilih tab **Plugins**, lalu unggah zip-nya dan aktifkan.
    - **Claude Code:** jalankan `/plugin install skp-dosen --marketplace bsnegara/skp-dosen`.
 2. Pasang ekstensi **Claude in Chrome**, lalu hubungkan dengan akun Claude Anda. Ini diperlukan untuk membuka dan mengisi e-Kinerja.
 3. Hubungkan **Google Drive** di pengaturan konektor Claude, supaya bukti bisa dicarikan.
 4. Masuk sendiri ke e-Kinerja di Chrome. Claude tidak mengetik kata sandi atau kode MFA Anda.
 
-Tanpa ekstensi Chrome, plugin tetap bisa membuat draf yang Anda tempel sendiri.
+Tanpa ekstensi Chrome, skill ini tetap bisa membuat draf yang Anda tempel sendiri.
 
 ## Contoh permintaan
 
@@ -37,8 +37,8 @@ Tanpa ekstensi Chrome, plugin tetap bisa membuat draf yang Anda tempel sendiri.
 ## Yang perlu Anda ketahui
 
 - Claude menunjukkan isian dan meminta persetujuan sebelum menyimpan. Anda tetap bertanggung jawab atas isi SKP.
-- Bila bukti belum ada, realisasi ditulis "belum ada realisasi". Plugin ini tidak dibuat untuk mengarang capaian.
-- Predikat ditentukan Pejabat Penilai. Angka kredit dari plugin ini hanya perkiraan.
+- Bila bukti belum ada, realisasi ditulis "belum ada realisasi". Skill ini tidak dibuat untuk mengarang capaian.
+- Predikat ditentukan Pejabat Penilai. Angka kredit dari skill ini hanya perkiraan.
 - Isian yang tersimpan mungkin langsung terlihat oleh atasan.
 - Folder bukti yang terbuka lewat tautan bisa dilihat siapa saja. Tutup NIM, nilai, dan data peserta.
 - Aturan diperiksa 27 Desember 2026. Ikuti edaran kampus Anda bila berbeda.

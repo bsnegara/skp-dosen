@@ -1,6 +1,6 @@
 {
   "name": "skp-dosen",
-  "description": "Plugin Claude untuk mengisi SKP dosen ASN di e-Kinerja BKN.",
+  "description": "Skill agentic Claude untuk mengisi SKP dosen ASN di e-Kinerja BKN.",
   "owner": { "name": "Benny Sukma Negara" },
   "plugins": [
     {
